@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>JSON Tree Selector (native)</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>JSON Tree Selector</h1>
+    <div class="controls">
+      <textarea id="jsonInput" placeholder="Paste JSON here or click Load example"></textarea>
+      <div class="buttons">
+        <button id="loadExample">Load Example</button>
+        <button id="renderTree">Render Tree</button>
+        <button id="sendSelected">Send Selected to Backend</button>
+      </div>
+    </div>
+
+    <div id="treeContainer" class="tree"></div>
+
+    <div id="result" class="result"></div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
